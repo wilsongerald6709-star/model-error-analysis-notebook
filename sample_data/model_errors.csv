@@ -1,0 +1,16 @@
+date,prompt_id,error_category,severity,note
+2026-01-05,101,Factual Error,High,Incorrect founding date given for company
+2026-01-06,102,Instruction Miss,Medium,Ignored word-count constraint
+2026-01-08,103,Hallucination,High,Cited a nonexistent research paper
+2026-01-09,104,Formatting Error,Low,Missing bullet points when list was requested
+2026-01-12,105,Factual Error,Medium,Wrong unit conversion in calculation
+2026-01-13,106,Refusal Error,Medium,Declined a benign summarization request
+2026-01-15,107,Hallucination,High,Fabricated a statistic with false precision
+2026-01-16,108,Instruction Miss,Low,Skipped one of three requested sub-questions
+2026-01-19,109,Factual Error,High,Misattributed a quote to the wrong person
+2026-01-20,110,Formatting Error,Low,Used prose instead of requested table
+2026-01-22,111,Hallucination,Medium,Invented a source URL
+2026-01-23,112,Instruction Miss,Medium,Ignored specified tone/style request
+2026-01-26,113,Factual Error,Low,Rounded a figure incorrectly
+2026-01-27,114,Refusal Error,Low,Over-cautious refusal on a factual history question
+2026-01-29,115,Hallucination,High,Fabricated a citation with fake page numbers
